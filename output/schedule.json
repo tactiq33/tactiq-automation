@@ -1496,7 +1496,13 @@
     "caption_en": "Your path from C to PRO 🎓 — 52 units, 621 questions, sequential unlocking so you learn it right. Arabic & English, works offline.",
     "hashtags": "#TactIQ #UEFA #CoachingBadges #تدريب #FootballEducation",
     "week": 17,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-11-29T22:57:30.745Z",
+    "result": "FB post id: 1165944773275795_122147338299400511 | IG media id: 17961877635017763"
   },
   {
     "date": "2026-12-01",
