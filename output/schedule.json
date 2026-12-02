@@ -1518,7 +1518,13 @@
     "caption_en": "Download TactIQ now ⚽",
     "hashtags": "#TactIQ",
     "week": 17,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-02T05:15:21.184Z",
+    "result": "FB post id: 1165944773275795_122148209361400511 | IG media id: 18654012334053726"
   },
   {
     "date": "2026-12-01",
@@ -1534,7 +1540,13 @@
     "caption_en": "Your courses, plans & tools with you — even offline 📶 On the pitch or on the road, TactIQ keeps working. Download free 👇",
     "hashtags": "#TactIQ #OfflineApp #FootballCoaching #تطبيق_كرة_قدم #CoachTools",
     "week": 17,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-02T05:15:38.291Z",
+    "result": "FB post id: 1165944773275795_122148209463400511 | IG media id: 18474094786188238"
   },
   {
     "date": "2026-12-02",
