@@ -1563,7 +1563,13 @@
     "caption_en": "See the movement & decision — step by step ▶️ animated tactical lessons: press, cover, transitions.",
     "hashtags": "#TactIQ #FootballCoaching #كرة_قدم #تدريب_كرة_القدم",
     "week": 17,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-03T09:39:57.348Z",
+    "result": "FB video id: 2398993124172452 | IG reel id: 17954561946356677"
   },
   {
     "date": "2026-12-04",
