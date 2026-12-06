@@ -1607,7 +1607,13 @@
     "caption_en": "Finished a level? Claim your certificate and share it 🏅 — every stage from C to PRO ends with a real achievement. Start today.",
     "hashtags": "#TactIQ #UEFA #CoachingBadges #إنجاز #FootballEducation",
     "week": 18,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-06T23:00:38.359Z",
+    "result": "FB post id: 1165944773275795_122150422353400511 | IG media id: 18039103859888630"
   },
   {
     "date": "2026-12-08",
