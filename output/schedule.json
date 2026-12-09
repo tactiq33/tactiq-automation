@@ -1674,7 +1674,13 @@
     "caption_en": "365 days of growth 📅 a daily illustrated drill, a pitch task, and a reflection.",
     "hashtags": "#TactIQ #FootballCoaching #كرة_قدم #تدريب_كرة_القدم",
     "week": 18,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-09T22:58:48.018Z",
+    "result": "FB video id: 1207492878301051 | IG reel id: 18102801101395006"
   },
   {
     "date": "2026-12-11",
