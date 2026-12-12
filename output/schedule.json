@@ -1696,7 +1696,13 @@
     "caption_en": "All your tools in one place 🧰 — match reports, lineup pitch, weekly planner, video analysis, player profiles & a drill designer.",
     "hashtags": "#TactIQ #CoachTools #FootballAnalysis #أدوات_المدرب #MatchDay",
     "week": 19,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-12T01:01:13.899Z",
+    "result": "FB post id: 1165944773275795_122152797813400511 | IG media id: 17915294589306858"
   },
   {
     "date": "2026-12-13",
