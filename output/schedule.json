@@ -1740,7 +1740,13 @@
     "caption_en": "Download TactIQ now ⚽",
     "hashtags": "#TactIQ",
     "week": 19,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-15T13:06:23.643Z",
+    "result": "FB post id: 1165944773275795_122154202467400511 | IG media id: 18121196351038383"
   },
   {
     "date": "2026-12-15",
