@@ -1785,7 +1785,13 @@
     "caption_en": "Before: random memorising ❌ After: a structured UEFA path & daily plan ✅",
     "hashtags": "#TactIQ #FootballCoaching #كرة_قدم #تدريب_كرة_القدم",
     "week": 19,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-16T23:19:25.532Z",
+    "result": "FB video id: 1903277244190239 | IG reel id: 17895742632627598"
   },
   {
     "date": "2026-12-18",
