@@ -1896,7 +1896,13 @@
     "caption_en": "Tactical challenge 🧠 what's the best shape against a 4-3-3? Answer below 👇",
     "hashtags": "#TactIQ #FootballCoaching #كرة_قدم #تدريب_كرة_القدم",
     "week": 20,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-23T21:44:43.248Z",
+    "result": "FB video id: 3406168926234306 | IG reel id: 17949803703386944"
   },
   {
     "date": "2026-12-25",
