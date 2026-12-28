@@ -1940,10 +1940,14 @@
     "caption_en": "No need to start from zero ✅ — take a quick test and the app places you at the right unit for your level.",
     "hashtags": "#TactIQ #LevelUp #FootballCoaching #تدريب #SkillCheck",
     "week": 21,
-    "status": "error",
-    "done_platforms": [],
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
     "attempts": 1,
-    "error": "Graph error: {\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Image required\",\"error_user_msg\":\"Make sure that your Page post includes an image that can be used in an ad.\",\"fbtrace_id\":\"AWWh9_UYyndlTkg-jF7ZFMn\"}"
+    "published_at": "2026-12-28T18:22:10.955Z",
+    "result": "FB post id: 1165944773275795_122158998447400511 | IG media id: 18131550625905324"
   },
   {
     "date": "2026-12-29",
