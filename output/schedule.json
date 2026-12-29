@@ -1985,7 +1985,13 @@
     "caption_en": "Become a pro coach 🚀 — full UEFA pathway + 365-day plans. Swipe up / download now ⬇",
     "hashtags": "#TactIQ #Download #FootballApp #تطبيق_كرة_قدم",
     "week": 21,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-29T22:32:31.360Z",
+    "result": "FB post id: 1165944773275795_122159333871400511 | IG media id: 18463733857120122"
   },
   {
     "date": "2026-12-30",
