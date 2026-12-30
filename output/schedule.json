@@ -2008,7 +2008,13 @@
     "caption_en": "TactIQ is here ⚽ a full coaching pathway in your pocket: UEFA courses C→PRO, 365-day plans, animated lessons & coach tools. Download free 👇",
     "hashtags": "#TactIQ #FootballCoaching #كرة_قدم #تدريب_كرة_القدم",
     "week": 21,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2026-12-30T22:36:09.325Z",
+    "result": "FB video id: 1192665549794870 | IG reel id: 18356425924271282"
   },
   {
     "date": "2027-01-01",
