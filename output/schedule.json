@@ -2030,7 +2030,13 @@
     "caption_en": "What's the #1 trait of a great coach? 🧠 Tactical IQ? Communication? Discipline? Reading players? Tell us below 👇",
     "hashtags": "#TactIQ #FootballCoaching #CoachLife #تدريب_كرة_القدم #FootballChat",
     "week": 22,
-    "status": "pending"
+    "status": "done",
+    "done_platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "published_at": "2027-01-01T16:15:31.149Z",
+    "result": "FB post id: 1165944773275795_122159804133400511 | IG media id: 18116610362193810"
   },
   {
     "date": "2027-01-03",
